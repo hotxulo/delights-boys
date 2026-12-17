@@ -1,28 +1,24 @@
-![Delights Boys](cartel.jpg)
+![Delights Boys](dlby.jpg)
 
 # Delights Boys
 
-Mod de GTA VI: en el Delights Cabaret de Port Gellhorn bailan chicos.
+En el Delights Cabaret de Port Gellhorn bailan 33 chicos. Mod para GTA VI 1.0.2.1 con Vodka.
 
 [English](#english)
 
-- 33 chicos distintos, todos adultos y de cuerpo marcado.
+- Todos son adultos, de cuerpo marcado y con nombre artístico.
 - Tanga rosa o amarilla, cadenas, relojes y anteojos.
 - Hacen lo mismo que las bailarinas: caminan por el salón, bailan en los caños, saludan y dan el baile privado.
-- Tienen nombre artístico de varón y una voz masculina opcional.
 - Los colores, la altura y la lista de chicos se cambian en un archivo de texto.
 
 ## Instalar
 
-1. Bajá el [**ZIP con la voz masculina**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0-con-voz.zip).
+1. [**Descargá Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). El ZIP incluye el mod y las voces.
 2. En el launcher de Vodka, abrí **Mods → Open folder**.
-3. Extraé `delights-boys.dll` y `delights-boys-voces.bin` juntos en esa carpeta y abrí el juego.
+3. Con el juego cerrado, extraé `delights-boys.dll` y `delights-boys-voces.bin` en esa carpeta. Si ya tenías el mod, conservá tu `delights-boys.ini`.
+4. Abrí el juego.
 
-**¿Ya tenés la DLL?** Bajá solo [**delights-boys-voces.bin**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-voces.bin), ponelo al lado de la DLL y reiniciá el juego. Conservá tu `.ini`.
-
-Si preferís las voces del juego, instalá solo [**delights-boys.dll**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys.dll) o sacá el `.bin` y reiniciá. Para desactivar todo el mod, apagalo en **Mods**.
-
-Está probado con Vodka v0.7.1 y v0.7.5. Solo funciona con la versión 1.0.2.1 del juego.
+Probado con Vodka v0.7.1 y v0.7.5. Podés desactivarlo desde **Mods**.
 
 ## Configurar
 
@@ -46,25 +42,21 @@ Queda en `target\x86_64-pc-windows-msvc\release\delights_boys.dll`.
 
 ## English
 
-GTA VI mod: the dancers at the Delights Cabaret in Port Gellhorn are guys.
+This mod brings 33 male dancers to Delights Cabaret in Port Gellhorn. Requires GTA VI 1.0.2.1 and Vodka.
 
-- 33 different guys, all adults, all ripped.
+- All dancers are adults with athletic builds and stage names.
 - Pink or yellow thong, chains, watches and glasses.
 - They do everything the original dancers do: walk the floor, work the poles, greet you and give private dances.
-- Male stage names and an optional male voice.
 - Colours, height and the list of guys can be changed in a text file.
 
 ### Install
 
-1. Download the [**ZIP with the male voice**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0-con-voz.zip).
+1. [**Download Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). The ZIP includes the mod and the voices.
 2. In the Vodka launcher, open **Mods → Open folder**.
-3. Extract `delights-boys.dll` and `delights-boys-voces.bin` into that folder together and start the game.
+3. With the game closed, extract `delights-boys.dll` and `delights-boys-voces.bin` into that folder. If you're updating, keep your existing `delights-boys.ini`.
+4. Start the game.
 
-**Already have the DLL?** Download just [**delights-boys-voces.bin**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-voces.bin), put it next to the DLL and restart the game. Keep your existing `.ini`.
-
-For the original voices, install just [**delights-boys.dll**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys.dll) or remove the `.bin` and restart. You can disable the entire mod in **Mods**.
-
-Tested with Vodka v0.7.1 and v0.7.5. Requires game version 1.0.2.1.
+Tested with Vodka v0.7.1 and v0.7.5. You can disable the mod in **Mods**.
 
 ### Settings
 
@@ -80,6 +72,6 @@ Tested with Vodka v0.7.1 and v0.7.5. Requires game version 1.0.2.1.
 
 [GPL-3.0-or-later](LICENSE).
 
-Mod hecho por fans, gratis y sin fines de lucro. El paquete opcional usa una conversión de las voces del juego con Applio. El mod no modifica los archivos del juego en disco ni sirve para conseguirlo. No tiene relación con Rockstar Games ni Take-Two, ni su aprobación. Grand Theft Auto es una marca de Take-Two.
+Mod hecho por fans, gratis y sin fines de lucro. El mod no modifica los archivos del juego en disco ni sirve para conseguirlo. No tiene relación con Rockstar Games ni Take-Two, ni su aprobación. Grand Theft Auto es una marca de Take-Two.
 
-Free, non-commercial fan mod. The optional pack uses in-game dialogue converted with Applio. The mod doesn't change game files on disk or help anyone obtain the game. Not affiliated with or endorsed by Rockstar Games or Take-Two. Grand Theft Auto is a trademark of Take-Two.
+Free, non-commercial fan mod. The mod doesn't change game files on disk or help anyone obtain the game. Not affiliated with or endorsed by Rockstar Games or Take-Two. Grand Theft Auto is a trademark of Take-Two.
