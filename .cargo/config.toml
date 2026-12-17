@@ -1,0 +1,3 @@
+[target.x86_64-pc-windows-msvc]
+# Sin depender del Visual C++ Redistributable, y sin la carpeta de quien compila adentro del .dll.
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/PDBALTPATH:%_PDB%"]

@@ -1,0 +1,12 @@
+/target
+/paquete
+# Nada del juego ni audio: al repo va solo código
+*.bin
+*.rpf
+*.awc
+*.wav
+*.opus
+*.ogg
+*.m4a
+*.mp3
+*.log

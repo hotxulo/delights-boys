@@ -1,0 +1,30 @@
+[package]
+name = "delights-boys"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Mod de GTA VI para Vodka: en el club Delights bailan chicos."
+publish = false
+
+[lib]
+name = "delights_boys"
+crate-type = ["cdylib"]
+
+[dependencies]
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_System_IO"] }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
