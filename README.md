@@ -4,37 +4,40 @@
 
 **GTA VI 1.0.2.1 · Vodka** · [English](#english)
 
-Los pibes se pasean por el salón, te saludan y bailan en el caño. Si te pinta, también podés pedir un baile privado.
+Delights Boys reemplaza a las bailarinas del club por bailarines. Mantiene las animaciones originales, los saludos y los bailes privados.
 
-Usan tangas rosas o amarillas y las combinan con cadenas, relojes y anteojos. Vos elegís quiénes aparecen y qué accesorios lleva cada uno.
+## Instalación
 
-## Cómo instalarlo
+1. [**Descargá Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip).
+2. Con el juego cerrado, abrí **Mods → Open folder** en el launcher de Vodka.
+3. Extraé `delights-boys.dll` y `delights-boys-voces.bin` en esa carpeta.
+4. Iniciá el juego.
 
-1. [**Bajá Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). El ZIP ya trae las voces.
-2. Cerrá el juego y, en el launcher de Vodka, entrá en **Mods → Open folder**.
-3. Extraé `delights-boys.dll` y `delights-boys-voces.bin` en esa carpeta. Si ya tenías el mod, quedate con tu `delights-boys.ini`.
-4. Abrí el juego y listo.
+Si ya tenías el mod, conservá tu `delights-boys.ini` para no perder los cambios.
 
-Probado con Vodka v0.7.1 y v0.7.5. Lo podés desactivar desde **Mods**.
+Probado con Vodka v0.7.1 y v0.7.5. Podés desactivar el mod desde **Mods**.
 
-## Dejalo a tu gusto
+## Configuración
 
-La primera vez que abrís el juego, el mod crea `delights-boys.ini` al lado de la DLL. Abrilo con el Bloc de notas.
+La primera vez que iniciás el juego, el mod crea `delights-boys.ini` en la misma carpeta que la DLL. Podés editarlo con el Bloc de notas.
 
-- En `[opciones]` podés cambiar el color de las tangas y la altura mínima.
-- En `[chicos]` elegís los accesorios de cada pibe. Si querés sacar a alguno, poné `;` al principio de su línea. Conviene dejar a los tres primeros para que el juego cargue las tangas.
+- En `[opciones]` elegís la altura mínima y el color de las tangas (rosa, amarillo o ambos).
+- En `[chicos]` elegís qué bailarines aparecen y qué accesorios usa cada uno (cadenas, relojes o anteojos).
 
-Guardá los cambios y volvé a abrir el juego para que los tome.
+Para sacar a un bailarín de la lista sin borrar su configuración, agregá `;` al principio de su línea. Conviene dejar activos a los tres primeros para que el juego cargue las tangas.
 
-## Si algo no anda
+Guardá el archivo y reiniciá el juego para aplicar los cambios.
 
-- **¿Seguís escuchando las voces originales?** Fijate que `delights-boys-voces.bin` esté al lado de la DLL y que en `[opciones]` del `.ini` diga `voz = 2924721d`.
-- **¿Alguno sigue con ropa de calle cuando entrás al club?** Dale unos segundos. El juego todavía está cargando el vestuario.
-- **¿Te sigue dando problemas?** [Abrí un issue](https://github.com/hotxulo/delights-boys/issues) y adjuntá `delights-boys.log`. Lo encontrás al lado de la DLL.
+## Problemas frecuentes
 
-## Cómo compilarlo
+- Si escuchás las voces originales, revisá que `delights-boys-voces.bin` esté junto a la DLL y que en `[opciones]` figure `voz = 2924721d`.
+- Al entrar al club, algunos bailarines pueden aparecer con ropa de calle durante unos segundos mientras el juego carga el vestuario.
 
-Si querés compilarlo por tu cuenta, corré este comando desde la carpeta del proyecto. Está probado con Rust 1.100.
+Para reportar un problema, [abrí un issue](https://github.com/hotxulo/delights-boys/issues) y adjuntá `delights-boys.log`. Está en la misma carpeta que la DLL.
+
+## Compilación
+
+Ejecutá este comando desde la carpeta del proyecto. La compilación se probó con Rust 1.100.
 
 ```sh
 cargo build --release --target x86_64-pc-windows-msvc
@@ -52,7 +55,7 @@ They wear pink or yellow thongs, chains, watches and glasses. You choose who app
 
 ### Install
 
-1. [**Download Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). The ZIP includes the mod and the voices.
+1. [**Download Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip).
 2. In the Vodka launcher, open **Mods → Open folder**.
 3. With the game closed, extract `delights-boys.dll` and `delights-boys-voces.bin` into that folder. If you're updating, keep your existing `delights-boys.ini`.
 4. Start the game.
@@ -78,6 +81,6 @@ Save your changes and restart the game.
 
 [GPL-3.0-or-later](LICENSE).
 
-Mod gratuito hecho por fans y sin fines de lucro. No toca los archivos del juego en disco ni sirve para conseguirlo. No tiene relación con Rockstar Games ni con Take-Two, y ninguna de las dos empresas lo avala. Grand Theft Auto es una marca de Take-Two.
+Mod gratuito y sin fines de lucro, creado por fans. No modifica los archivos del juego en disco ni permite obtener el juego. No está afiliado a Rockstar Games ni a Take-Two y no cuenta con su respaldo. Grand Theft Auto es una marca de Take-Two.
 
 Free, non-commercial fan mod. The mod doesn't change game files on disk or help anyone obtain the game. Not affiliated with or endorsed by Rockstar Games or Take-Two. Grand Theft Auto is a trademark of Take-Two.
