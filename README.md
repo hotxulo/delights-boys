@@ -2,52 +2,53 @@
 
 # Delights Boys
 
-En el Delights Cabaret de Port Gellhorn bailan 33 chicos. Mod para GTA VI 1.0.2.1 con Vodka.
+**GTA VI 1.0.2.1 · Vodka** · [English](#english)
 
-[English](#english)
+Los pibes se pasean por el salón, te saludan y bailan en el caño. Si te pinta, también podés pedir un baile privado.
 
-- Todos son adultos, de cuerpo marcado y con nombre artístico.
-- Tanga rosa o amarilla, cadenas, relojes y anteojos.
-- Hacen lo mismo que las bailarinas: caminan por el salón, bailan en los caños, saludan y dan el baile privado.
-- Los colores, la altura y la lista de chicos se cambian en un archivo de texto.
+Usan tangas rosas o amarillas y las combinan con cadenas, relojes y anteojos. Vos elegís quiénes aparecen y qué accesorios lleva cada uno.
 
-## Instalar
+## Cómo instalarlo
 
-1. [**Descargá Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). El ZIP incluye el mod y las voces.
-2. En el launcher de Vodka, abrí **Mods → Open folder**.
-3. Con el juego cerrado, extraé `delights-boys.dll` y `delights-boys-voces.bin` en esa carpeta. Si ya tenías el mod, conservá tu `delights-boys.ini`.
-4. Abrí el juego.
+1. [**Bajá Delights Boys 1.0.0**](https://github.com/hotxulo/delights-boys/releases/download/v1.0.0/delights-boys-1.0.0.zip). El ZIP ya trae las voces.
+2. Cerrá el juego y, en el launcher de Vodka, entrá en **Mods → Open folder**.
+3. Extraé `delights-boys.dll` y `delights-boys-voces.bin` en esa carpeta. Si ya tenías el mod, quedate con tu `delights-boys.ini`.
+4. Abrí el juego y listo.
 
-Probado con Vodka v0.7.1 y v0.7.5. Podés desactivarlo desde **Mods**.
+Probado con Vodka v0.7.1 y v0.7.5. Lo podés desactivar desde **Mods**.
 
-## Configurar
+## Dejalo a tu gusto
 
-La primera vez que abrís el juego aparece `delights-boys.ini` al lado del .dll. Se abre con el Bloc de notas y adentro está explicado qué es cada cosa. Para sacar a un chico, borrá su línea. Los cambios se aplican al abrir el juego de nuevo.
+La primera vez que abrís el juego, el mod crea `delights-boys.ini` al lado de la DLL. Abrilo con el Bloc de notas.
+
+- En `[opciones]` podés cambiar el color de las tangas y la altura mínima.
+- En `[chicos]` elegís los accesorios de cada pibe. Si querés sacar a alguno, poné `;` al principio de su línea. Conviene dejar a los tres primeros para que el juego cargue las tangas.
+
+Guardá los cambios y volvé a abrir el juego para que los tome.
 
 ## Si algo no anda
 
-- Si seguís oyendo las voces del juego, verificá que el archivo se llame `delights-boys-voces.bin`, que esté junto a la DLL y que en `[opciones]` del `.ini` figure `voz = 2924721d`.
-- Al entrar al club, alguno puede tardar unos segundos en quedar en tanga: el juego todavía está cargando su ropa.
-- Para avisar de un problema, abrí un [issue](https://github.com/hotxulo/delights-boys/issues) y adjuntá `delights-boys.log`, que está al lado del .dll.
+- **¿Seguís escuchando las voces originales?** Fijate que `delights-boys-voces.bin` esté al lado de la DLL y que en `[opciones]` del `.ini` diga `voz = 2924721d`.
+- **¿Alguno sigue con ropa de calle cuando entrás al club?** Dale unos segundos. El juego todavía está cargando el vestuario.
+- **¿Te sigue dando problemas?** [Abrí un issue](https://github.com/hotxulo/delights-boys/issues) y adjuntá `delights-boys.log`. Lo encontrás al lado de la DLL.
 
-## Compilar
+## Cómo compilarlo
 
-Con Rust (probado con la 1.100):
+Si querés compilarlo por tu cuenta, corré este comando desde la carpeta del proyecto. Está probado con Rust 1.100.
 
-```
+```sh
 cargo build --release --target x86_64-pc-windows-msvc
 ```
 
-Queda en `target\x86_64-pc-windows-msvc\release\delights_boys.dll`.
+La DLL queda en `target\x86_64-pc-windows-msvc\release\delights_boys.dll`.
 
 ## English
 
-This mod brings 33 male dancers to Delights Cabaret in Port Gellhorn. Requires GTA VI 1.0.2.1 and Vodka.
+**Requires GTA VI 1.0.2.1 and Vodka.**
 
-- All dancers are adults with athletic builds and stage names.
-- Pink or yellow thong, chains, watches and glasses.
-- They do everything the original dancers do: walk the floor, work the poles, greet you and give private dances.
-- Colours, height and the list of guys can be changed in a text file.
+The guys walk the floor, greet you and dance on the poles. You can also ask for a private dance.
+
+They wear pink or yellow thongs, chains, watches and glasses. You choose who appears and which accessories each dancer wears.
 
 ### Install
 
@@ -60,7 +61,12 @@ Tested with Vodka v0.7.1 and v0.7.5. You can disable the mod in **Mods**.
 
 ### Settings
 
-`delights-boys.ini` appears next to the DLL the first time you start the game, with comments in English. Restart the game after changing it.
+The mod creates `delights-boys.ini` next to the DLL the first time you start the game. Open it in Notepad.
+
+- Under `[opciones]`, you can change the thong colours and minimum height.
+- Under `[chicos]`, you can change each dancer's accessories. To remove a dancer, put `;` at the start of his line. Keep the first three entries so the game can load the thongs.
+
+Save your changes and restart the game.
 
 ### Troubleshooting
 
@@ -72,6 +78,6 @@ Tested with Vodka v0.7.1 and v0.7.5. You can disable the mod in **Mods**.
 
 [GPL-3.0-or-later](LICENSE).
 
-Mod hecho por fans, gratis y sin fines de lucro. El mod no modifica los archivos del juego en disco ni sirve para conseguirlo. No tiene relación con Rockstar Games ni Take-Two, ni su aprobación. Grand Theft Auto es una marca de Take-Two.
+Mod gratuito hecho por fans y sin fines de lucro. No toca los archivos del juego en disco ni sirve para conseguirlo. No tiene relación con Rockstar Games ni con Take-Two, y ninguna de las dos empresas lo avala. Grand Theft Auto es una marca de Take-Two.
 
 Free, non-commercial fan mod. The mod doesn't change game files on disk or help anyone obtain the game. Not affiliated with or endorsed by Rockstar Games or Take-Two. Grand Theft Auto is a trademark of Take-Two.
